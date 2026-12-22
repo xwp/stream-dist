@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'xwp/stream',
-        'pretty_version' => 'v4.5.1',
-        'version' => '4.5.1.0',
-        'reference' => '1ab57b6d4a1d5e3c5cc1e0ec72fe100a4007d209',
+        'pretty_version' => 'dev-master',
+        'version' => 'dev-master',
+        'reference' => '77287f498832eab883a1524bc131c09dd3b7b334',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -29,9 +29,9 @@
             'dev_requirement' => false,
         ),
         'xwp/stream' => array(
-            'pretty_version' => 'v4.5.1',
-            'version' => '4.5.1.0',
-            'reference' => '1ab57b6d4a1d5e3c5cc1e0ec72fe100a4007d209',
+            'pretty_version' => 'dev-master',
+            'version' => 'dev-master',
+            'reference' => '77287f498832eab883a1524bc131c09dd3b7b334',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
